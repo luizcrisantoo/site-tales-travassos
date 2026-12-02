@@ -1,0 +1,9 @@
+/* Paleta do Dr. Tales: bege da camisa e madeira do consultório */
+:root {
+  --brand: #7a5636; --brand-strong: #5f4128; --brand-deep: #432e1c; --gold: #ecd9bf; --accent: #b98a5a; --wine: #2a1d12; --wine-deep: #1c130b;
+  --bg-1: #fbf9f6; --bg-2: #f5efe7; --bg-3: #eadfd1; --bg-4: #5f4128; --bg-5: #4f3622; --bg-6: #432e1c; --bg-7: #2e2014;
+  --text: #271e16; --text-muted: #5c4e42; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eadccb; --line: #ece3d8;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
